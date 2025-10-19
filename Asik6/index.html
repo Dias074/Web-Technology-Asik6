@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Website</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #ae0000;">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img src="images/mcdonalds_logo.png" alt="McDonalds Logo" style="height: 40px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#gallery">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="register.html">Registration</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Best Sellers Section -->
+  <section class="container my-5">
+    <h1 class="text-center responsive-heading">Best Sellers</h1>
+    <div class="card-row">
+      <div class="card-custom">
+        <img src="images/big_mac.avif" alt="Burger">
+        <h3>Big Mac</h3>
+        <p>Delicious beef burger with cheese and salad.</p>
+        <button>Order Now</button>
+      </div>
+      <div class="card-custom">
+        <img src="images/french_fries.webp" alt="Fries">
+        <h3>Fries</h3>
+        <p>Crispy golden fries with ketchup.</p>
+        <button>Order Now</button>
+      </div>
+      <div class="card-custom">
+        <img src="images/Coke.jpg" alt="Drink">
+        <h3>Frozen Coke</h3>
+        <p>Refreshing soda to go with your meal.</p>
+        <button>Order Now</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <main class="container my-5">
+    <section class="gallery" id="gallery">
+      <h2 class="text-center mb-4" style="color: #ae0000;">Menu</h2>
+      <div class="row">
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/big_mac.avif" alt="Burger" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/french_fries.webp" alt="Fries" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/pizza.jpg" alt="Pizza" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/Coke.jpg" alt="Cola" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/icecream.jpg" alt="Ice Cream" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+          <div class="gallery-item">
+            <img src="images/chiken.png" alt="Chicken" class="img-fluid">
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 mb-4">
+            <div class="gallery-item">
+              <img src="images/salad.avif" alt="Salad" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="gallery-item">
+              <img src="images/nuggets.jpg" alt="Nuggets" class="img-fluid">
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 mb-4">
+            <div class="gallery-item">
+              <img src="images/sandwich.webp" alt="Sandwich" class="img-fluid">
+            </div>
+          </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Contact Form -->
+  <section id="contact" class="container my-5">
+    <h2 class="text-center">Contact Us</h2>
+    <form action="#" method="post" novalidate>
+        <div class="mb-3">
+            <label for="name" class="form-label">Name</label>
+            <input type="text" class="form-control" id="name" required maxlength="50">
+            <div class="invalid-feedback">
+                Please enter your name.
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" required>
+            <div class="invalid-feedback">
+                Please enter a valid email address.
+            </div>
+        </div>
+        <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="3" required></textarea>
+            <div class="invalid-feedback">
+                Please enter your message.
+            </div>
+        </div>
+        <button type="submit" class="btn btn-danger">Submit</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p> +7 777 121 99 09 | contact@mcdonalds.kz | 2025 Food Website</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+</html>
